@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vanessa — track, photography & K-dramas</title>
+  <meta name="description" content="Personal page for Vanessa — track & field, photography, and Korean dramas." />
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#5eead4; /* teal */
+      --accent-2:#60a5fa; /* blue */
+      --text:#0f1724;
+      --radius:14px;
+      --container:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; background:linear-gradient(180deg,#fbfdff 0%, #f0f6ff 100%);
+      color:var(--text); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      padding:32px 20px; display:flex; justify-content:center;
+    }
+    .wrap{ width:100%; max-width:var(--container); }
+    header{
+      display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:28px;
+    }
+    .brand{ display:flex; gap:12px; align-items:center; text-decoration:none; color:var(--text); }
+    .logo{
+      width:56px;height:56px;border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex; align-items:center; justify-content:center; font-weight:800; color:#04263b;
+      box-shadow:0 6px 22px rgba(92, 140, 180, 0.12);
+    }
+    main{ display:grid; gap:24px; }
+    .hero{
+      background:var(--card); border-radius:var(--radius); padding:28px; box-shadow:0 10px 30px rgba(15,23,36,0.06);
+      display:grid; grid-template-columns: 1fr 360px; gap:20px; align-items:center;
+    }
+    .intro h1{ margin:0 0 6px; font-size:1.9rem; letter-spacing:-0.01em; }
+    .intro p{ margin:0 0 14px; color:var(--muted); }
+    .cta-row{ display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+    .btn{
+      display:inline-block; padding:10px 14px; border-radius:10px; font-weight:700; text-decoration:none;
+      background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:#012033;
+    }
+    .btn.secondary{ background:transparent; border:1px solid rgba(15,23,36,0.06); color:var(--text); font-weight:700; padding:9px 12px; }
+
+    /* profile column */
+    .profile{
+      text-align:center;
+      padding:18px; border-radius:12px; background:linear-gradient(180deg, rgba(96,165,250,0.03), rgba(96,165,250,0.01));
+      border:1px solid rgba(15,23,36,0.03);
+    }
+    .avatar{
+      width:140px;height:140px;border-radius:50%;display:inline-block;
+      object-fit:cover;border:6px solid white; box-shadow:0 12px 30px rgba(2,6,23,0.08);
+    }
+    .name{ font-weight:800; margin-top:12px; font-size:1.05rem; }
+    .sub{ color:var(--muted); font-size:13px; margin-top:4px; }
+
+    /* interests */
+    .interests{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:6px; }
+    .interest{
+      background:var(--card); padding:14px; border-radius:12px; text-align:center; box-shadow:0 6px 18px rgba(2,6,23,0.04);
+      border:1px solid rgba(15,23,36,0.03);
+    }
+    .interest img{ width:100%; height:180px; object-fit:cover; border-radius:10px; display:block; margin:0 auto 12px; }
+    .interest h3{ margin:6px 0 6px; font-size:1.05rem }
+    .interest p{ margin:0; color:var(--muted); font-size:14px; }
+
+    /* sections */
+    section.card{ background:var(--card); border-radius:var(--radius); padding:20px; box-shadow:0 10px 30px rgba(15,23,36,0.04); border:1px solid rgba(15,23,36,0.03); }
+    .grid-2{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+
+    /* contact */
+    .contact-grid{ display:grid; grid-template-columns:1fr 220px; gap:18px; align-items:start; }
+    .contact-card{ padding:14px; border-radius:10px; border:1px dashed rgba(15,23,36,0.04); background:linear-gradient(180deg, rgba(94,234,212,0.02), transparent); }
+    .muted{ color:var(--muted); }
+
+    /* links list */
+    .links a{ display:inline-block; margin-right:10px; color:var(--accent-2); text-decoration:none; font-weight:700; }
+
+    footer{ text-align:center; margin-top:6px; color:var(--muted); font-size:14px; }
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{ grid-template-columns:1fr; }
+      .interests{ grid-template-columns:repeat(2,1fr); }
+      .contact-grid{ grid-template-columns:1fr; }
+    }
+    @media (max-width:640px){
+      .interests{ grid-template-columns:1fr; }
+      header{ flex-direction:column; align-items:flex-start; gap:12px; }
+    }
+
+    /* small helper styles for centered images inside interest boxes */
+    .centered{ display:flex; justify-content:center; align-items:center; overflow:hidden; }
+    a.note-link{ color:var(--accent-2); text-decoration:underline; font-weight:700; }
+    .fake-contact{ font-weight:700; color:var(--text); }
+    .sudoku-embed{ width:100%; height:480px; border:0; border-radius:10px; overflow:hidden; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true">V</div>
+        <div>
+          <div style="font-weight:800">Vanessa</div>
+          <div style="font-size:13px;color:var(--muted)">track & field • photography • Korean dramas</div>
+        </div>
+      </a>
+
+      <nav style="display:flex;gap:12px;align-items:center">
+        <a class="btn" href="#summer">Summer plans</a>
+        <a class="btn secondary" href="#contact">Send a note</a>
+        <a class="btn secondary" href="#sudoku">Play Sudoku</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero card" aria-labelledby="introTitle">
+        <div class="intro">
+          <h1 id="introTitle">Hey — I'm Vanessa.</h1>
+          <p>Runner, shutterbug, and hopeless K-drama fan. I love the rush of a good sprint, framing light perfectly, and dramatic plot twists that make me cry on public transit.</p>
+
+          <div class="cta-row" style="margin-top:12px;">
+            <a class="btn" href="#interests">See my interests</a>
+            <a class="btn secondary" href="#contact">Send me a note</a>
+            <a class="btn secondary" href="#summer">Summer ideas</a>
+          </div>
+
+          <div style="margin-top:16px; color:var(--muted); font-size:14px;">
+            Quick facts: I train 4x/week • I shoot in natural light • I watch at least one K-drama per month
+          </div>
+        </div>
+
+        <aside class="profile" aria-label="Profile card">
+          <!-- avatar uses a neutral placeholder — replace with your portrait if you want -->
+          <img class="avatar" src="https://source.unsplash.com/collection/542909/?portrait" alt="Vanessa avatar placeholder" />
+          <div class="name">Vanessa</div>
+          <div class="sub">Track & Field • Photography • K-Dramas</div>
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">Based in: Portland, OR</div>
+        </aside>
+      </section>
+
+      <!-- INTERESTS -->
+      <section id="interests" class="card" aria-labelledby="interestTitle">
+        <h2 id="interestTitle">My favorites</h2>
+        <div class="interests" style="margin-top:12px;">
+          <article class="interest" aria-labelledby="i1">
+            <div class="centered"><img src="https://source.unsplash.com/featured/?track,athlete,sprinting" alt="Track and field athlete running" /></div>
+            <h3 id="i1">Track & Field</h3>
+            <p class="muted">I love the focus of sprint training and the thrill of a close finish.</p>
+          </article>
+
+          <article class="interest" aria-labelledby="i2">
+            <div class="centered"><img src="https://source.unsplash.com/featured/?camera,photography,flatlay" alt="Photography camera flat lay" /></div>
+            <h3 id="i2">Photography</h3>
+            <p class="muted">Natural light, shadow, and clean composition. I collect vintage lenses and unanswered critique requests.</p>
+          </article>
+
+          <article class="interest" aria-labelledby="i3">
+            <div class="centered"><img src="https://source.unsplash.com/featured/?korean-drama,poster" alt="Korean drama poster" /></div>
+            <h3 id="i3">K-Dramas</h3>
+            <p class="muted">Comfort TV: romance, slice-of-life, and the occasional fantasy epic. Recommendations welcome.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SUGGESTED SUMMER -->
+      <section id="summer" class="card" aria-labelledby="summerTitle">
+        <h2 id="summerTitle">What I might do this summer</h2>
+        <div class="grid-2" style="margin-top:12px;">
+          <div>
+            <p class="muted">A few ideas that combine my interests — pick one, or all of them if you enjoy being sweaty and happy.</p>
+            <ul>
+              <li><strong>Weekend photo & trail run retreat</strong> — local guided trail run in the morning, golden-hour photo workshop in the evening.</li>
+              <li><strong>City photo walk + K-drama screening</strong> — join a street photography walk followed by an outdoor K-drama viewing party.</li>
+              <li><strong>Community track meet + portrait mini-session</strong> — race in a low-key meet, then trade sprinting tips for a 10-minute portrait session.</li>
+            </ul>
+
+            <p style="margin-top:8px;">
+              If you want details, I usually check local meetup listings and the city parks page. Here’s one curated event board that often lists interesting combos:
+              <br>
+              <a class="links" href="https://www.meetup.com" target="_blank" rel="noopener">Find related meetups</a>
+            </p>
+          </div>
+
+          <div>
+            <div style="padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(96,165,250,0.03), rgba(96,165,250,0.01));height:100%;">
+              <h4 style="margin-top:0">Short summer checklist</h4>
+              <ol style="margin-top:8px;color:var(--muted)">
+                <li>Book a sunrise photo walk</li>
+                <li>Sign up for 1 local 5K or track clinic</li>
+                <li>Find a K-drama outdoor screening near you</li>
+                <li>Test a new film simulation preset</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="card" aria-labelledby="contactTitle">
+        <h2 id="contactTitle">Contact</h2>
+        <div class="contact-grid" style="margin-top:12px;">
+          <div>
+            <p class="muted">Want to send a note? Want to collaborate on photos, runs, or K-drama marathons? Use the contact form, or send an email directly.</p>
+
+            <form id="noteForm" style="margin-top:12px; display:grid; gap:8px;">
+              <input name="name" type="text" placeholder="Your name" aria-label="Your name" required style="padding:10px;border-radius:8px;border:1px solid rgba(15,23,36,0.06)" />
+              <input name="email" type="email" placeholder="you@example.com" aria-label="Your email" required style="padding:10px;border-radius:8px;border:1px solid rgba(15,23,36,0.06)" />
+              <textarea name="message" placeholder="Short note to Vanessa..." aria-label="Message" required style="padding:10px;border-radius:8px;border:1px solid rgba(15,23,36,0.06);min-height:120px"></textarea>
+
+              <div style="display:flex;gap:8px;align-items:center">
+                <button class="btn" type="submit">Send note</button>
+                <div id="noteStatus" style="color:var(--muted);font-size:14px">Not actually sent — demo only</div>
+              </div>
+            </form>
+
+            <p style="margin-top:12px;color:var(--muted)">Or email directly: <a class="note-link" href="mailto:vanessa@example.com">vanessa@example.com</a></p>
+          </div>
+
+          <aside class="contact-card" aria-label="Contact info">
+            <h4 style="margin-top:0">Quick contact</h4>
+            <div style="margin-top:8px">
+              <div class="muted">Phone</div>
+              <div class="fake-contact">(555) 019-2847</div>
+            </div>
+            <div style="margin-top:10px">
+              <div class="muted">Address</div>
+              <div class="fake-contact">123 Cherry Blossom Ln<br>Portland, OR 97205</div>
+            </div>
+
+            <div style="margin-top:12px">
+              <div class="muted">Send a quick note</div>
+              <a class="note-link" href="mailto:vanessa@example.com?subject=Hello%20Vanessa">Email Vanessa</a>
+            </div>
+
+            <div style="margin-top:12px">
+              <div class="muted">Notes</div>
+              <div style="font-size:13px;color:var(--muted)">This page uses placeholder contact details for demo purposes.</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SUDOKU -->
+      <section id="sudoku" class="card" aria-labelledby="sudokuTitle">
+        <h2 id="sudokuTitle">Sudoku — play here</h2>
+        <p class="muted" style="margin-top:6px">Quick sudoku to kill a few minutes. If you prefer a full app, click the external link below.</p>
+
+        <!-- Embed an external sudoku site (iframe) for simplicity -->
+        <div style="margin-top:12px">
+          <iframe class="sudoku-embed" title="Sudoku" src="https://nine.web.app" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+        </div>
+
+        <p style="margin-top:8px;color:var(--muted);font-size:13px">Or try a larger solver: <a href="https://sudoku.com" target="_blank" rel="noopener">sudoku.com</a></p>
+      </section>
+
+      <footer>
+        <div>Made for Vanessa • <span style="color:var(--muted)">a little personal site to share what you love</span></div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // lightweight demo: form doesn't actually send, just simulates feedback
+    (function(){
+      const form = document.getElementById('noteForm');
+      const status = document.getElementById('noteStatus');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = form.name.value.trim();
+        const email = form.email.value.trim();
+        const msg = form.message.value.trim();
+        if(!name || !email || !msg){
+          status.textContent = 'Please fill every field.';
+          status.style.color = '#f43f5e';
+          return;
+        }
+        status.textContent = 'Thanks! This is a demo — message not actually sent.';
+        status.style.color = 'var(--accent-2)';
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
